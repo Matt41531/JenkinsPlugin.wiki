@@ -10,7 +10,9 @@ Look at MP3
 
 Contributions:
 Lukas worked towards connecting Jenkins and GitHub
+
 Matthew, Joshua, Lukas worked on setting the edge cases
+
 Matthew, Joshua, Lukas worked on user stories
 
 Artifacts:
