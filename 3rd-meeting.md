@@ -1,5 +1,7 @@
 3/5/18
 Meeting: 1 hour during class
+* Confirm our plugin is possible to create
+* Start on HelloWorld plugin
 
 Contributions
 * Matthew and Joshua connected GitHub and Jenkins
