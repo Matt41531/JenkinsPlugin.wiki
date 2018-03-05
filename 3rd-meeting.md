@@ -4,7 +4,7 @@ Meeting: 1 hour during class
 Contributions
 * Matthew and Joshua connected GitHub and Jenkins
 * Matthew got confirmation from Dr. Yu that our project is on the right track
-* Matthew and Joshua worked on the Hello World example
+* Joshua worked on the Hello World example
 
 Artifact:
 * https://github.com/Matt41531/JenkinsPlugin
