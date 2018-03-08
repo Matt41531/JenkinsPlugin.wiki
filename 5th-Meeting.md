@@ -1,16 +1,12 @@
-3/6/18 Meeting: 10:45am-12:20pm
-*Continue working on user stories for MP3 and interation 1
+3/8/18 Meeting: 10:45am-12:20pm
+*Finish iteration 1
 
 *Finish HelloWorld
 
 Contributions
-*Matthew, Joshua, and Steven completed user stories
+*Matthew, Joshua, and Lukas completed iterations and task for MP3 
 
-*The above worked on MP3
-
-*Joshua worked on Hello World
-
-*Steven updated the wiki page for this time
+*Matthew updated the wiki page
 
 Artifact:
 *https://github.com/Matt41531/JenkinsPlugin
