@@ -1,6 +1,6 @@
 
 1: 	
-Title: /<Test Random Inputs Type Bool/>
+Title: Test Random Inputs Type Bool
 
 	Priority: <1>
 	
