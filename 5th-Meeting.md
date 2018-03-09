@@ -1,4 +1,4 @@
-3/8/18 Meeting: 
+3/8/18 Meeting  Minutes: 
 * Time: 1 hour 45 minutes 
 
 * Finish iteration 1
