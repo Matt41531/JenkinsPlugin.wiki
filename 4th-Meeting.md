@@ -1,5 +1,5 @@
 3/6/18 
-Meeting: 10:45am-12:20pm
+Meeting: Time: 1 hour 45 minutes
 * Continue working on user stories for MP3 and interation 1
 * Finish HelloWorld
 
