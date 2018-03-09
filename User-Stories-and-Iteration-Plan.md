@@ -1,3 +1,6 @@
+Project Description: Jenkins plugin used to automatically test random inputs and generated edge cases where applicable. This plugin will use a Junit test written by the user and then fill in the inputs with the randomly generated inputs, thus to make testing a breeze!
+
+
 
 1: 	
 Title: Test Random Inputs Type Bool
