@@ -118,6 +118,7 @@ Units (Story Points): 13
 
 
   Iteration 1:
+
 ** Week 1:
 Set up infrastructure for the plugin project
 
@@ -125,15 +126,18 @@ Set up infrastructure for the plugin project
 Create code to generate random numbers for ints and bools, as the first step toward testing random inputs
    
   Iteration 2:
+
 ** Week 3:
 <Test Random Inputs Type Bool (1)>
 <Test Random Inputs Type Int (2)>
 
 ** Week 4:
+
 <Test Random Inputs Type Double (3)>
 <Test Random Inputs Type Char (4)>
 
   Iteration 3:
+
 ** Week 5:
 <Test Random Inputs Type String (5)>
 
