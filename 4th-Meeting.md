@@ -1,6 +1,7 @@
 3/6/18 
-Meeting: Time: 1 hour 45 minutes
-* Continue working on user stories for MP3 and interation 1
+Meeting Minutes: 
+* Time: 1 hour 45 minutes
+* Continue working on user stories for MP3 and iteration 1
 * Finish HelloWorld
 
 Contributions
