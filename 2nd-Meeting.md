@@ -1,5 +1,6 @@
 2/23/28
-Meeting Minutes: Time: 1 hour 45 minutes
+Meeting Minutes: 
+* Time: 1 hour 45 minutes
 * Attempt hello world plugin
 * Connect Jenkins and GitHub
 * Share permissions for Jenkins
