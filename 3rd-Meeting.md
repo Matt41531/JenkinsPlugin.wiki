@@ -1,5 +1,6 @@
 3/5/18
-Meeting: 1 hour during class
+Meeting Minutes: 
+* Time: 1 hour during class
 * Confirm our plugin is possible to create
 * Start on HelloWorld plugin
 
