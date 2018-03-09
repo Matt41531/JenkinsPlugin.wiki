@@ -1,20 +1,23 @@
-3/8/18 Meeting: Time: 1 hour 45 minutes 
+3/8/18 Meeting: 
+* Time: 1 hour 45 minutes 
 
-*Finish iteration 1
+* Finish iteration 1
 
-*Finish HelloWorld
+* Finish HelloWorld
 
 Contributions
 
-*Matthew, Joshua, and Lukas completed iterations and task for MP3 
+* Matthew, Joshua, and Lukas completed iterations and task for MP3 
 
-*Matthew updated the wiki page
+* Matthew updated the wiki page
 
 Artifact:
 *https://github.com/Matt41531/JenkinsPlugin
 
 Direction:
 
-*Finish MP3 and iteration 1
+* Finish MP3 and iteration 1
 
-*Finish HelloWorld
+* Submit MP3
+
+* Finish HelloWorld
