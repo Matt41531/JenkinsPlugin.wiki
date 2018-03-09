@@ -1,7 +1,7 @@
 2/23/28
 
 Meeting Minutes:
-Time: 1 hour
+* Time: 1 hour
 * Sign team contract
 * Discuss project ideas for the plugin
 * Get approval from professor
