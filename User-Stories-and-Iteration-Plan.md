@@ -146,6 +146,9 @@ Create code to generate random numbers for ints and bools, as the first step tow
 
 User Story 13 Tasks:
 Task A: Open up the code, to allow searching
+
 Task B: Look at the code for float and double division
+
 Task C: Do all the other edge cases for other operations to simplify the expression
+
 Task D: All that is left to do now is set the x to 0 or a negative int for the division operation edge case
