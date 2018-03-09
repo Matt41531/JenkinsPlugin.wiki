@@ -1,4 +1,4 @@
-3/8/18 Meeting: 10:45am-12:20pm
+3/8/18 Meeting: Time: 1 hour 45 minutes 
 *Finish iteration 1
 
 *Finish HelloWorld
