@@ -1,4 +1,4 @@
-2/23/28
+2/23/18
 Meeting Minutes: 
 * Time: 1 hour 45 minutes
 * Attempt hello world plugin
