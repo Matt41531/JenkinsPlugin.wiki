@@ -8,6 +8,7 @@ Contributions:
 * Matthew, Josh, Lukas worked on Junit tests in Java
 * We created calculator code that we took from the internet
 * We created Junit test for calculator
+* We worked on our user stories, addition and subtraction
 
 
 Artifacts:
