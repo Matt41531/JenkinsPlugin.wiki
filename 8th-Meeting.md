@@ -5,7 +5,7 @@ Meeting Minutes:
 
 Contributions: 
 * Watched Youtube video about building Junit tests in Java
-* Matthew, Josh, Lucas worked on Junit tests in Java
+* Matthew, Josh, Lukas worked on Junit tests in Java
 * We created calculator code that we took from the internet
 * We created Junit test for calculator
 
