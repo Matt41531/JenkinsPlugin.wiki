@@ -11,8 +11,8 @@ Contributions:
 * Discussed the presentation for Friday
 
 Artifacts:
-*https://github.com/Matt41531/JenkinsPlugin GitHub
-*Eclipse
+* https://github.com/Matt41531/JenkinsPlugin GitHub
+* Eclipse
 
 Direction:
 * Work on connecting our Jenkins
