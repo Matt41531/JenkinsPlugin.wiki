@@ -1,7 +1,7 @@
 4/10/2018
 
 Meeting Time:
-* 50 Minutes
+* 1hr 15Minutes
 
 Contributions:
 * Matthew, and Lukas connected to Jenkins on Joshua's machine
