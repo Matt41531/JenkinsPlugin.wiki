@@ -15,3 +15,5 @@ Direction:
 * update the plugin to take in a file parameter for the plugin to check for expressions
 
 * finish removing unnecessary features of the HelloWorldBuilder.java
+
+* build the webpage for the output
