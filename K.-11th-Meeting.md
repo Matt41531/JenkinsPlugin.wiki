@@ -6,17 +6,17 @@ Time: 1 hour 15 minutes
 
 Contributions:
 
-*Josh used what he learned during his meeting with Dr. Yu to install Jenkins on his VM
+* Josh, Matthew, Lukas, Steven used what they learned during the meeting with Dr. Yu to install Jenkins on his VM
 
-*Josh worked on sharing the Jenkins with the group
+* Josh, Matthew, Lukas, Steven worked on sharing the Jenkins with the group
 
 Artifacts:
-*https://github.com/Matt41531/JenkinsPlugin GitHub
+* https://github.com/Matt41531/JenkinsPlugin GitHub
 
-*Eclipse
+* Eclipse
 
-*Jenkins
+* Jenkins
 
 Direction:
 
-*Finish sharing jenkins
+* Finish sharing jenkins
